@@ -1,7 +1,9 @@
 pandas
-yfinance>=0.2.54
+yfinance
 requests
 beautifulsoup4
 lxml
 gspread
 oauth2client
+numpy
+certifi>=2026.10.19
